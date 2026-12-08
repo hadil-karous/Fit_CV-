@@ -205,18 +205,7 @@ python offline_eval.py --mode Squat     # one exercise
 
 ---
 
-## Attribution
 
-The model architecture, dataset, and training pipeline were built by
-[Soorya Natarajan](https://github.com/sooryanatarajan) (original repo:
-AI-FITNESS-TRACKER). This fork adds productionization by
-[Priyansh Gupta](https://github.com/prawnsgupta): the pinned dependency set
-(see `requirements.txt` — newer MediaPipe drops the legacy `mp.solutions` Pose
-API), FastAPI fixes, headless offline evaluation (`offline_eval.py`), shared
-`features.py` (training/eval no longer initialise the MediaPipe camera stack),
-CI, and documentation.
-
----
 
 ## Acknowledgements
 
